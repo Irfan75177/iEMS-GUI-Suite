@@ -96,4 +96,4 @@ iEMS-GUI-Suite/
 [LinkedIn](https://www.linkedin.com/in/tayyab-tahir-99ab74162/)
 
 ## 📌 License
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+Copyright (c) 2025 Tayyab Tahir. All rights reserved.
