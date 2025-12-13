@@ -93,7 +93,9 @@ iEMS-GUI-Suite/
 
 ## 👤 Creator and Contributor
 **Tayyab Tahir**  
-[LinkedIn](https://www.linkedin.com/in/tayyab-tahir-99ab74162/)
+[LinkedIn](https://www.linkedin.com/in/tayyab-tahir-99ab74162/)  
+**Muhammad Irfan**
+[LinkedIn](https://www.linkedin.com/in/dr-engr-muhammad-irfan-943ba936/)  
 
 ## 📌 License
-Copyright (c) 2025 Tayyab Tahir. All rights reserved.
+Copyright (c) 2025 Tayyab Tahir & Muhammad Irfan. All rights reserved.
