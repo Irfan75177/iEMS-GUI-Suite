@@ -2,9 +2,10 @@
 
 A desktop **GUI application** that allows anyone to **configure an Energy Management System (EMS) environment**, **train and validate EMS-related models**, and **visualize results** using simple point-and-click controls — **no hard-end coding experience needed**.
 
-**Designed by Tayyab Tahir**. 
+**Designed by: Tayyab Tahir**.  
+**Contributed by: Muhammad Irfan**
 
-<img width="480" height="640" alt="iEMS_logo_" src="https://github.com/user-attachments/assets/b091262a-f547-4b78-8adb-bbba4ce724a6" />
+<img width="480" height="640" alt="iEMS_logo" src="https://github.com/user-attachments/assets/b7d96032-6953-4a39-a4e9-b1049523e5ab" />
 
 
 ---
